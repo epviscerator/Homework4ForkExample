@@ -1,2 +1,4 @@
 Hello, my name is Ethan Pham
 Hello, our names are Ethan Pham and Christopher Gulsby and we are working on hw4 together.
+
+Hello, our names are Ethan Pham and Keana De Padua and we are also working on hw4 together.
